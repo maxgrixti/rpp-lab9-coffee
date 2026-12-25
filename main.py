@@ -17,7 +17,7 @@ orders = {}
 
 
 class JsonFormatter(logging.Formatter):
-    """Одна запись журнала — одна строка JSON."""
+    """Одна запись журнала – одна строка JSON."""
 
     def format(self, record):
         return json.dumps({

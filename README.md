@@ -14,13 +14,20 @@ python demo.py
 `demo.py` создаёт пять заказов и завершает первые три. Чтобы на графиках появились линии, повторите его несколько раз с паузами:
 
 ```bash
-for i in 1 2 3 4 5 6 7 8; do python demo.py; sleep 6; done
+for i in 1 2 3 4 5 6 7 8
+do
+  python demo.py
+  sleep 6
+done
 ```
 
 В PowerShell:
 
 ```powershell
-1..8 | ForEach-Object { py demo.py; Start-Sleep -Seconds 6 }
+1..8 | ForEach-Object {
+  py demo.py
+  Start-Sleep -Seconds 6
+}
 ```
 
 | Адрес | Что там |
@@ -48,7 +55,7 @@ docker compose start app   # оповещение снимется
 
 ## Файлы
 
-- `main.py` — эндпоинты, JSON-логи и метрики
-- `demo.py` — тестовые запросы
-- `prometheus/` — опрос `app:8000` раз в 5 секунд и правило оповещения
-- `grafana/` — источник данных, загрузка панели и её экспорт `dashboard.json`
+- `main.py` – эндпоинты, JSON-логи и метрики
+- `demo.py` – тестовые запросы
+- `prometheus/` – опрос `app:8000` раз в 5 секунд и правило оповещения
+- `grafana/` – источник данных, загрузка панели и её экспорт `dashboard.json`
