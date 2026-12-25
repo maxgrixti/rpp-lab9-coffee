@@ -1,0 +1,9 @@
+{
+  "name": "lab9-coffee",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false },
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
+  "forwardPorts": [8000, 9090, 3000]
+}

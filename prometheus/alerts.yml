@@ -1,0 +1,8 @@
+groups:
+  - name: availability
+    rules:
+      - alert: ServiceDown
+        expr: up{job="app"} == 0
+        for: 30s
+        annotations:
+          summary: "Сервис кофейни недоступен"
